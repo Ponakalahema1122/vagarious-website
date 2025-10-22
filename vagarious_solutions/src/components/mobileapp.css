@@ -1,0 +1,169 @@
+
+/*.mobile-container {
+
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.mobile-title {
+    text-align: center;       
+    font-size: 28px;
+    color: #2d67ad;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.mobile-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;           
+    flex-wrap: wrap;           
+}
+
+.mobile-text {
+    flex: 1;
+    min-width: 300px;
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+    color: #333;
+}
+
+.mobile-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.mobile-image img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}*/
+/* Container for the whole section */
+/*.mobile-container {
+
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.mobile-title {
+    text-align: center;
+    font-size: 32px;
+    color: #2d67ad;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+
+.mobile-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap; 
+}
+
+
+.mobile-text {
+    flex: 1;
+    min-width: 300px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+    text-align: justify;
+}
+
+
+.mobile-image {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.mobile-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+@media screen and (max-width: 900px) {
+    .mobile-section {
+        flex-direction: column-reverse; 
+        gap: 30px;
+    }
+    
+    .mobile-title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+}*/
+/* Container for the Mobile Section */
+.mobile-container {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    box-sizing: border-box; /* Ensure padding doesn't break layout */
+}
+
+/* Centered Section Title */
+.mobile-title {
+    text-align: center;
+    font-size: 32px;
+    color: #2d67ad;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+/* Two-Column Layout: Text + Image */
+.mobile-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap; /* Stack vertically on smaller screens */
+}
+
+/* Text Side Styling */
+.mobile-text {
+    flex: 1;              /* Take up available space */
+    min-width: 300px;     /* Ensure it doesn't shrink too small */
+    font-size: 16px;
+    line-height: 1.8;     /* Comfortable reading line height */
+    color: #333;
+    text-align: justify;
+}
+
+/* Image Side Styling */
+.mobile-image {
+    flex: 1;              /* Take up available space */
+    min-width: 300px;     /* Ensure it doesn't shrink too small */
+    text-align: center;
+}
+
+.mobile-image img {
+    width: 100%;          /* Responsive width */
+    max-width: 500px;     /* Prevent image from being too large */
+    border-radius: 15px;  /* Rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+    object-fit: cover;    /* Ensure image scales nicely */
+}
+
+/* Responsive Design: Screens smaller than 900px */
+@media screen and (max-width: 900px) {
+    .mobile-section {
+        flex-direction: column-reverse; /* Image below text */
+        gap: 30px;                      /* Smaller spacing for stacked layout */
+    }
+
+    .mobile-title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+}
+
+

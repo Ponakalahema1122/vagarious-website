@@ -1,0 +1,20 @@
+
+
+.contact-form input,
+.contact-form textarea {
+  display: block;
+  width: 60%;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.contact-form button {
+  background: #0c3c78;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+}

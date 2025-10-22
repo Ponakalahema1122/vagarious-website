@@ -1,0 +1,140 @@
+
+/* jobs.css */
+
+.job-application-container {
+    max-width: 850px; /* Controls the overall width of the content */
+    margin: 40px auto; /* Centers the container horizontally */
+    padding: 30px 40px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.job-application-container h1 {
+    color: #004488; /* Primary header color */
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.job-application-container h2 {
+    color: #333;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* Image Styling */
+.job-detail-image {
+    width: 100%;
+    height: auto;
+    max-height: 400px; 
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.image-caption {
+    text-align: center;
+    font-style: italic;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+
+.job-application-container ul {
+    list-style-type: disc;
+    margin-left: 20px;
+    padding-left: 0;
+}
+
+.job-application-container li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Form Styles */
+.application-form {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.application-form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #004488;
+}
+
+.application-form input[type="text"], 
+.application-form input[type="email"],
+.application-form input[type="file"],
+.application-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Important for width consistency */
+}
+
+.submit-button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #0056b3;
+}
+/* jobs.css or your CSS file */
+.web-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px; /* space between text and image */
+    padding: 50px;
+    flex-wrap: wrap; /* for responsiveness */
+}
+
+.web-text {
+    flex: 1; /* text takes half the width */
+    min-width: 300px; /* responsive minimum */
+}
+
+.web-text strong {
+    display: block;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #2d67ad;
+}
+
+.web-text p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.web-image {
+    flex: 1; /* image takes half the width */
+    min-width: 300px;
+    text-align: center;
+}
+
+.web-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+}

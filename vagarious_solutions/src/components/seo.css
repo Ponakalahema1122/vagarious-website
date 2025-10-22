@@ -1,0 +1,58 @@
+
+
+.seo-container {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.seo-title {
+    text-align: center; /* Centered title */
+    font-size: 32px;
+    color: #2d67ad;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+.seo-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap; /* Stack on small screens */
+}
+
+.seo-text {
+    flex: 1;
+    min-width: 300px;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+    color: #333;
+}
+
+.seo-image {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.seo-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 900px) {
+    .seo-section {
+        flex-direction: column-reverse;
+        gap: 30px;
+    }
+
+    .seo-title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+}

@@ -1,0 +1,80 @@
+
+/* Main Section */
+.staffing-section {
+  padding: 60px 20px;
+  background-color: #f8f9fa;
+}
+
+/* Two-column layout */
+.staffing-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+  flex-wrap: wrap; /* Makes it responsive */
+}
+
+/* Left Side - Text */
+.staffing-text {
+  flex: 1;
+  min-width: 320px;
+}
+
+.staffing-text h1 {
+  color: #2d67ad;
+  font-size: 32px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.staffing-text h2 {
+  color: #2d67ad;
+  margin-bottom: 20px;
+  font-size: 24px;
+  text-align: left;
+}
+
+.staffing-text p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #333;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+/* Right Side - Image */
+.staffing-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 400px;
+  
+}
+
+.staffing-image img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+ 
+}
+
+/* Responsive Design for Small Screens */
+@media (max-width: 900px) {
+  .staffing-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .staffing-text h1,
+  .staffing-text h2 {
+    text-align: center;
+  }
+
+  .staffing-image img {
+    max-width: 100%;
+  }
+}

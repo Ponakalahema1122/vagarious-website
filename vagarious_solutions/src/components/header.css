@@ -1,0 +1,56 @@
+
+/* Header.css */
+
+header {
+  background-color: #2d67ad;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 30px;
+  flex-wrap: wrap;
+  width: 100%;
+  
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+
+}
+
+nav li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav li:hover {
+  color: #ffd700;
+}
+
+.apply-btn {
+  background: #ffd700;
+  color: #0c3c78;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.apply-btn:hover {
+  background: #f0c800;
+}

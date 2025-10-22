@@ -1,0 +1,68 @@
+
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: whitesmoke;
+  color: #333;
+  
+  flex-direction: column;
+  min-height: 50vh;
+}
+
+
+
+
+
+section {
+  padding: 60px;
+  text-align: center;
+  flex-grow: 1;
+}
+
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s ease-in forwards;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color:brown;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+
+
+
+
+footer {
+  background: #0c3c78;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+
+  border: 0;
+  top: 1px;
+  position: relative;
+}
+.secondhome {
+  
+  bottom: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  color:black;
+  text-align: center;
+  font-size: 24px;
+  width: 60%;
+  margin: 40px auto 0;
+}
+
+
+
